@@ -1,0 +1,6 @@
+@RomeTownAssessmentGrading.WebApi_HostAddress = http://localhost:5138
+
+GET {{RomeTownAssessmentGrading.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
